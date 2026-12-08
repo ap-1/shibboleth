@@ -1,0 +1,3 @@
+# shibboleth
+
+Headless Shibboleth login
